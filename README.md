@@ -99,7 +99,7 @@ A database-based application for managing student records.
 
 - AWS Cloud Practitioner Essentials
 - AWS Skill Builder
-- NPTEL – Internet of Things 4.0
+- NPTEL – Cloud computing
 - AI & Machine Learning
 - Python
 - Java
